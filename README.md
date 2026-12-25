@@ -1,3 +1,5 @@
+[![TurboDocx React Google Drive Picker](./banner.png)](https://www.turbodocx.com)
+
 # React-google-drive-picker (Hard Fork by TurboDocx)
 
 Google Drive Picker custom hook, maintained by TurboDocx.
